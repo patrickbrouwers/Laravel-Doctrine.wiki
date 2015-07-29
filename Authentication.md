@@ -1,6 +1,6 @@
 Laravel offers an amazing Auth system out of the box. http://laravel.com/docs/5.1/authentication
 
-Of course we don't want to loose those abilities in our applications. This packages supplies a UserProvider for Doctrine.
+Of course we don't want to lose those abilities in our applications. This packages supplies a UserProvider for Doctrine.
 
 Start with changing the driver to `doctrine` in `config/auth.php`
 
